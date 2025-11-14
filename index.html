@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake — Jeu</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Snake</h1>
+      <div class="info">
+        <div>Score : <span id="score">0</span></div>
+        <div id="status">Prêt — appuie sur une flèche pour commencer</div>
+      </div>
+      <canvas id="game" width="400" height="400"></canvas>
+      <div class="controls">
+        <button id="restart">Recommencer</button>
+        <button id="pause">Pause</button>
+      </div>
+      <p class="hint">Contrôles : flèches ou ZQSD / WASD. Clique sur "Recommencer" pour repartir.</p>
+      <footer>Fait par Sky9</footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
